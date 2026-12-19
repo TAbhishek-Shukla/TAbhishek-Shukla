@@ -73,7 +73,9 @@ flowchart LR
 ### GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TAbhishek-Shukla&bg_color=0d1117&color=38bdf8&line=38bdf8&point=f8fafc&area=true&hide_border=true" alt="Abhishek Shukla GitHub Activity Graph" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=TAbhishek-Shukla&them1e=tokyonight" alt="Abhishek Shukla GitHub Summary Graph" width="100%" />
+  <br /><br />
+  <img src="https://streak-stats.demolab.com?user=TAbhishek-Shukla&theme=tokyonight&hide_border=true" alt="Abhishek Shukla GitHub Streak" />
 </div>
 
 <br />
@@ -82,3 +84,4 @@ flowchart LR
   <sub><strong>Always curious. Always learning. Always building.</strong></sub>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284c7,50:1e1b4b,100:0f172a&height=110&section=footer" alt="Footer Wave" width="100%" />
 </div>
+
